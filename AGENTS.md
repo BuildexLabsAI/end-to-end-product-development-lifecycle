@@ -1,17 +1,24 @@
-# repo-name
+# end-to-end-product-development-lifecycle
 
-One sentence: what this repository is.
+An agent skill, Idea-to-Product, that takes a founder from a raw idea to ready-to-build product documents.
 
 ## Commands
 
-- Install: `command`
-- Run: `command`
-- Test: `command`
-- Sanity check: `a fast command that proves the repository works`
+- Install: nothing to install. Python 3 runs the test.
+- Run: tell a coding agent to read `src/idea-to-product/SKILL.md`, then tell it an idea
+- Test: `python3 tests/test_skill_files.py`
+- Sanity check: the same test (seconds, no network)
 
 ## Project conventions
 
-Rules that apply only to this repository. Delete this section if there are none.
+- The skill is `src/idea-to-product/`. It must work alone when only that folder is copied or linked.
+- `src/idea-to-product/templates/AGENTS.md` is a template for the founder's project. It holds no instructions for this repository.
+- **Keep the names.** The names of the stages, phases, roles and documents come from the specification of the skill. Do not
+  rename or translate them. Finnish items stay Finnish and English items stay English.
+- **Change a rule in every place.** The same matter can be in `SKILL.md`, in more than one module and in a template. Search for
+  it in the whole skill folder before you change it.
+- The product as a whole is specified and designed. `MVP_SCOPE.md` decides only what is built first.
+- The text of the repository names no agent tool. Write "agent skill" or "coding agent".
 
 <!-- buildexlabs-standard:start (copy of src/agents-block.md in BuildexLabsAI/.github; edit it there, not here) -->
 ## BuildexLabsAI repository standard
